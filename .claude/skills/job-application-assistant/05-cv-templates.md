@@ -207,10 +207,8 @@ The class defines the accent color as DodgerBlue (`#4F83FF`). The `\colorlet{acc
 ## Profile Statement Templates
 
 <!-- Populated by /setup — one template per role type that applies to this candidate -->
-- **Technical:** [PROFILE_STATEMENT_TECHNICAL]
-- **Domain:** [PROFILE_STATEMENT_DOMAIN]
-- **Consulting:** [PROFILE_STATEMENT_CONSULTING]
-- **Leadership:** [PROFILE_STATEMENT_LEADERSHIP]
+- **Technical:** Front-end developer with 6 years of experience building web applications with React, Next.js and Angular, including legacy migrations and multitenant architectures serving multiple clients from a single codebase. Integrates AI development tools (Claude Code, agents and custom skills) into a spec-driven workflow to deliver complete features faster while keeping control of architecture and quality. Used to working alongside design, backend and product management.
+- **Domain:** Front-end developer specializing in multitenant architectures and in refactoring legacy code to improve scalability, with production experience in real-time geospatial dashboards (Mapbox GL, Deck.GL, Socket.IO) and in urban-parking and livestock-management platforms. Designed a single Next.js codebase that serves 6+ municipalities, each with its own branding and configuration, without per-client rebuilds.
 
 Use the template matching the target role type. These tokens are 3–4 line profile statements placed in the `\cvsection{Summary}` block. They are the only tokens in this file; all other content is static framework text.
 

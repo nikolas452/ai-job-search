@@ -48,10 +48,13 @@ skills match and still be fraudulent. See `08-legitimacy.md` for the verdict mod
 Beyond skill match, evaluate whether the role's tasks will **energize** the user. This assessment feeds directly into the Career Alignment score.
 
 **Tasks that energize:**
-- [ENERGIZING_TASKS]
+- Feature development on interesting projects
+- Learning new technologies when the project needs them
+- Refactors and migrations with freedom to modernize the solution
+- Multitenant and architecture design work
 
 **Tasks that drain:**
-- [DRAINING_TASKS]
+- Maintaining legacy projects with outdated libraries and versions that limit which solutions can be applied
 
 Non-task factors to also evaluate: leadership style, department culture, company values, degree of autonomy.
 
@@ -70,30 +73,52 @@ Non-task factors to also evaluate: leadership style, department culture, company
 
 <!-- Populated by /setup — describes the candidate's self-assessed skill coverage -->
 **Strong Match:**
-- [STRONG_SKILLS]
+- TypeScript / JavaScript
+- React 18/19, Next.js 15 (App Router), Angular
+- State and data fetching (Redux Toolkit, Zustand, SWR, RxJS, Orval + OpenAPI)
+- UI and forms (Tailwind CSS, shadcn/ui, MUI v5, React Hook Form, Zod)
+- Front-end authentication (Firebase Authentication, OAuth 2.0 PKCE)
+- Maps and geospatial (Mapbox GL, Deck.GL)
+- Multitenant architecture, lazy loading / code splitting, internationalization (next-intl)
 
 **Moderate Match (1–2 learnable gaps):**
-- [MODERATE_SKILLS]
+- Node.js / Express (BFF and REST APIs)
+- MongoDB / Mongoose (queries, aggregation framework, schema design)
+- Docker and Docker Compose
+- CI/CD (GitHub Actions)
 
 **Weak Match (significant upskilling needed):**
-- [WEAK_SKILLS]
+- Relational databases (SQL)
+- Python
+- Java
+- .NET and the Microsoft ecosystem
+- AWS
 
 ## Experience Match Areas
 
 <!-- Populated by /setup -->
 **Strong Experience:**
-- [STRONG_EXPERIENCE]
+- Front-end development in production with React, Next.js and Angular (~6 years at DINOIA)
+- Multitenant architecture (one codebase serving 6+ municipalities without per-client rebuilds)
+- Legacy modernization and migrations (Angular monolith to lazy-loaded modules; legacy React to Next.js 15)
+- Real-time and geospatial dashboards (Mapbox GL, Deck.GL, Socket.IO)
 
 **Moderate Experience (transferable skills apply):**
-- [MODERATE_EXPERIENCE]
+- Node.js backend for own products (Express BFF with OAuth 2.0 PKCE)
+- Integration of external payment gateways (3 gateways in a 3-step payment flow)
+- Authentication flows (Firebase Authentication, Firebase Anonymous Auth, route-protection middlewares)
 
 **Entry-Level / Adjacent Experience:**
-- [ENTRY_EXPERIENCE]
+- Backend REST APIs and MongoDB (personal project: Crypto Tracker)
+- CI/CD and Docker (GitHub Actions, Docker Compose)
+- Spec-driven development with AI tools (Claude Code, OpenSpec)
 
 ## Career Goals
 
 <!-- Populated by /setup -->
-- [CAREER_GOALS]
+- Become a senior full-stack developer. Currently strong in front-end and, by own assessment, not yet at senior full-stack level.
+- Target Senior Front-End and semi-senior Full Stack roles as the stepping stone.
+- Prefers Argentine companies that deliver digital solutions through web design and development (agencies, software factories); Spanish-speaking LATAM/Spain companies hiring remotely are also acceptable.
 
 ## Salary Benchmark Integration
 

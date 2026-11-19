@@ -47,11 +47,61 @@ R — Result: What was the outcome? Quantify where possible.
 
 > **REQ-0012 note:** Path A creates stubs only when it discovers an achievement not already covered by a ready-made example. The "What Happened" and "Why It Matters" fields are filled by extraction from your documents; the S/T/A/R fields are left for you to complete from memory. The system never drafts S/T/A/R from inference.
 
-### [STUB_TITLE]
+### Angular monolith to modular lazy-loaded architecture (CaravanTechs)
 
-- **Source:** [STUB_SOURCE]
-- **What Happened:** [STUB_WHAT_HAPPENED]
-- **Why It Matters:** [STUB_WHY_IT_MATTERS]
+- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
+- **What Happened:** Identified and led a complete structural refactor of an Angular application with monolithic modules (initial load of ~100 MB), migrating it to a modular architecture with lazy loading, and set the folder structure, module conventions and code standards.
+- **Why It Matters:** Shows diagnosing a structural performance problem and leading an architecture change on a legacy codebase; fits ownership, technical leadership and performance questions.
+- **Situation:** *(complete this)*
+- **Task:** *(complete this)*
+- **Action:** *(complete this)*
+- **Result:** *(complete this)*
+
+### Single-codebase multitenant architecture for 6+ municipalities (Punto de Venta)
+
+- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
+- **What Happened:** Designed a subdomain-based multitenant architecture where one codebase serves 6+ municipalities, with dynamic themes, isolated Firebase projects, feature flags and per-environment configuration, resolved via Next.js middleware without per-client rebuilds.
+- **Why It Matters:** Demonstrates system design that scales without multiplying maintenance costs; fits architecture, trade-off and design-decision questions.
+- **Situation:** *(complete this)*
+- **Task:** *(complete this)*
+- **Action:** *(complete this)*
+- **Result:** *(complete this)*
+
+### Legacy React to Next.js 15 (App Router) migration (Punto de Venta)
+
+- **Source:** CV (Nicolas_Nitri_CV_ES.pdf)
+- **What Happened:** Completed the full migration of a legacy React application to Next.js 15 with App Router, adopting a functional-domain architecture, multi-layer route-protection middlewares and Firebase Authentication.
+- **Why It Matters:** Evidence of leading a large migration end to end; fits change-management, learning-new-technology and technical-decision questions.
+- **Situation:** *(complete this)*
+- **Task:** *(complete this)*
+- **Action:** *(complete this)*
+- **Result:** *(complete this)*
+
+### Express BFF with OAuth 2.0 PKCE (Parking Dashboard)
+
+- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
+- **What Happened:** Built a Backend for Frontend in Express that centralizes OAuth authentication, proxies to microservices, manages sessions and generates guest JWT tokens for embedded analytics.
+- **Why It Matters:** Shows reach beyond front-end and security-minded design; useful for "You don't have X" questions about backend experience and for the full-stack transition.
+- **Situation:** *(complete this)*
+- **Task:** *(complete this)*
+- **Action:** *(complete this)*
+- **Result:** *(complete this)*
+
+### Crypto Tracker backend (personal project)
+
+- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), Independent Projects section
+- **What Happened:** Built a REST API (33 operations, OpenAPI 3.0) with a separate scheduled-jobs worker using a distributed MongoDB lease, idempotent email alerts via the transactional outbox pattern, and a suite of 600+ tests with CI.
+- **Why It Matters:** Concrete evidence of backend growth toward full stack: data modeling, concurrency handling and testing discipline.
+- **Situation:** *(complete this)*
+- **Task:** *(complete this)*
+- **Action:** *(complete this)*
+- **Result:** *(complete this)*
+
+### Spec-driven development with AI tools
+
+- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
+- **What Happened:** Works with spec-driven development integrating Claude Code, agents, OpenSpec and custom skills: requirements are turned into spec proposals and each spec is developed on its own branch (implementation, archive, commit, merge); 50+ specs in Crypto Tracker.
+- **Why It Matters:** Shows a deliberate, controlled way of using AI to speed up delivery without losing architectural control; fits process and "how do you use AI" questions.
 - **Situation:** *(complete this)*
 - **Task:** *(complete this)*
 - **Action:** *(complete this)*

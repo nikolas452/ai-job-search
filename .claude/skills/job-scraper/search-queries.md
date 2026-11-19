@@ -10,9 +10,11 @@
 ## Search Sites
 
 <!-- Job portals to search, most-preferred first. /setup fills from your choices. -->
-- [SEARCH_SITE_1]
-- [SEARCH_SITE_2]
-- [SEARCH_SITE_3]
+- LinkedIn Jobs
+- Get on Board
+- Bumeran
+- Computrabajo
+- ZonaJobs
 
 ## Date Filter Rule
 
@@ -24,26 +26,37 @@ deadline has not expired.
 ## Priority 1 — Primary Role Direction
 
 <!-- Strongest match: your main target role + key skill in your ideal location. -->
-- "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-- "[YOUR_PRIMARY_JOB_TITLE]" "[YOUR_KEY_SKILL]" [YOUR_REGION]
+- "Senior Front-End Developer" Santa Fe
+- "Senior Front-End Developer" "React" remoto Argentina
+- "React Developer" Santa Fe
+- "Next.js Developer" "TypeScript" remoto Argentina
+- "Angular Developer" "TypeScript" remoto Argentina
 
 ## Priority 2 — Domain Expertise
 
 <!-- Vertical-specific queries combining your role with domain keywords. -->
-- "[YOUR_PRIMARY_JOB_TITLE]" "[YOUR_DOMAIN_KEYWORD_1]" [YOUR_REGION]
-- "[YOUR_DOMAIN_KEYWORD_2]" "[YOUR_KEY_SKILL]" [YOUR_COUNTRY]
+- "Front-End Developer" "multitenant" remoto Argentina
+- "multitenant" "React" Argentina
+- "geoespacial" "TypeScript" Argentina
+- "mapas" "React" Argentina
 
 ## Priority 3 — Adjacent Role Pivots
 
 <!-- Broader career directions your skills also fit. -->
-- "[ADJACENT_ROLE_TITLE_1]" [YOUR_REGION]
-- "[ADJACENT_ROLE_TITLE_2]" "[YOUR_KEY_SKILL]" [YOUR_COUNTRY]
+- "Full Stack Developer" "semi-senior" remoto Argentina
+- "Full Stack Developer" "Node.js" "React" Argentina
+- "Software Engineer" "TypeScript" remoto Argentina
+- "Software Engineer" Web "React" Argentina
 
 ## Priority 4 — Wider-Net Broad Queries
 
 <!-- Catch-all queries to surface postings the targeted searches miss. -->
-- "[YOUR_KEY_SKILL]" [YOUR_COUNTRY]
-- "[YOUR_DOMAIN_KEYWORD_1]" [YOUR_REGION]
+- "TypeScript" Argentina
+- "React Developer" remoto Latinoamérica
+- "React Developer" remoto España
+- agencia "desarrollo web" "React" Argentina
+- "software factory" "Next.js" Argentina
+- "soluciones digitales" "desarrollo web" Argentina
 
 ---
 
@@ -51,7 +64,7 @@ deadline has not expired.
 
 | Tier | Zone | Treatment |
 |------|------|-----------|
-| Ideal | [LOCATION_TIER_IDEAL] | Prioritize; surface first |
-| Acceptable | [LOCATION_TIER_ACCEPTABLE] | Include normally |
-| Borderline | [LOCATION_TIER_BORDERLINE] | Include with a commute/relocation note |
-| Too far | [LOCATION_TIER_TOO_FAR] | Exclude unless remote |
+| Ideal | Santa Fe, Argentina (hybrid or on-site); fully remote at Argentine companies | Prioritize; surface first |
+| Acceptable | Fully remote at Spanish-speaking LATAM/Spain companies hiring from Argentina | Include normally |
+| Borderline | None defined (edit this row to add one) | Include with a commute/relocation note |
+| Too far | On-site or hybrid outside Santa Fe; any role requiring relocation | Exclude unless remote |
