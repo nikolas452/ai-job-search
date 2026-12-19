@@ -78,7 +78,9 @@ if (pandoc) {
 if (pdfPath) {
   if (has('pdftotext')) {
     try {
-      const text = execFileSync('pdftotext', [pdfPath, '-']).toString();
+      // Force UTF-8: poppler defaults to the platform encoding (Latin-1 on Windows),
+      // which corrupts accented characters and makes the name check fail falsely.
+      const text = execFileSync('pdftotext', ['-enc', 'UTF-8', pdfPath, '-']).toString('utf8');
       const norm = text.toLowerCase();
       const checks = [];
       if (name) checks.push(['name', norm.includes(name.toLowerCase())]);
