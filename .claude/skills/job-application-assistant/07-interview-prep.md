@@ -28,14 +28,59 @@ R — Result: What was the outcome? Quantify where possible.
 
 <!-- /setup populates 3–6 STAR examples from the candidate's actual experience -->
 
-### [STAR_TITLE]
+### Angular monolith to modular lazy-loaded architecture (CaravanTechs)
 
-- **Skill Demonstrated:** [STAR_SKILL]
-- **Situation:** [STAR_SITUATION]
-- **Task:** [STAR_TASK]
-- **Action:** [STAR_ACTION]
-- **Result:** [STAR_RESULT]
-- **Applicable Question Types:** [STAR_QUESTION_TYPES]
+- **Skill Demonstrated:** Performance improvement, front-end architecture, initiative and ownership
+- **Situation:** The CaravanTechs Angular application was not optimized: it had two monolithic modules, no lazy loading and no screen-level modularization, so it tried to load everything at startup. The initial screen took at least 1 minute to load, which affected anyone using the system.
+- **Task:** When I received the project, I identified these problems and raised them. I was then asked to move forward with the performance improvement, and I took charge of the whole refactor.
+- **Action:** First, I broke the two monolithic modules down into smaller modules, one per screen, each grouping that screen's components and services, which made it easier to take the original modules apart. Then I applied lazy loading to the new modules. I also established the folder structure, module conventions and code standards for new development.
+- **Result:** Performance improved noticeably and loading times dropped considerably. The new structure allowed later features to be developed in an orderly, scalable way.
+- **Applicable Question Types:** "Tell me about a time you improved performance", "Tell me about a time you took initiative", "Describe a technical decision you made on a legacy codebase"
+
+### Single-codebase multitenant architecture for 6+ municipalities (Punto de Venta)
+
+- **Skill Demonstrated:** System design, multitenant architecture, scalability and ownership
+- **Situation:** There was a separate project for each municipality, each one deployed at its own URL, and the plan was to expand to more municipalities. All of them were meant to use the same solution, so it needed to be unified.
+- **Task:** I was assigned to solve this problem with a multitenant system, and I carried it out on my own.
+- **Action:** When a new municipality had to be added, I created a new project as the single codebase to unify all the existing ones, with a Next.js middleware that detects the municipality from a keyword in the URL subdomain. Each tenant is a key in a configuration object with its image and logo paths, Tailwind colors and environment variables, including those for its existing Firebase project, which I reused. I also built the feature flag system, mostly driven by that configuration, which turns functions, screens and buttons on or off for each municipality on top of the same base system.
+- **Result:** With a single codebase serving 6+ municipalities, each one could be reached just by changing a word in the URL. The system became more maintainable and scalable, and adding a new municipality got much simpler: adding its configuration was enough.
+- **Applicable Question Types:** "Tell me about a system you designed", "Tell me about a time you made a solution scalable", "Tell me about a project you handled on your own"
+
+### Legacy React to Next.js 15 (App Router) migration (Punto de Venta)
+
+- **Skill Demonstrated:** Legacy migration, planning and delivery coordination, front-end architecture
+- **Situation:** The application was built on legacy React code that was very hard to scale. We also needed to introduce a component library and Tailwind to standardize the system.
+- **Task:** I was assigned to carry out the migration. I coordinated the order of the work and the delivery times, and I implemented it, following the agreed plan.
+- **Action:** First, I set up the route structure, the shadcn/ui component library, Tailwind and the typed API client generated with Orval from the backend's OpenAPI specs, so the foundations were ready before building the screens. With every route navigable, I started with the login to establish the user flow from the beginning, then moved on to the home and the remaining screens, going faster where they were very similar. Finally, I focused on security, adding route-protection middlewares so that no screen could be visited without logging in.
+- **Result:** Migrating everything to Next.js gave us a much more maintainable and scalable system, with a component library and a shared color and typography system.
+- **Applicable Question Types:** "Tell me about a time you modernized a legacy system", "Tell me about a large task you planned and delivered", "How did you sequence a major technical change?"
+
+### Express BFF with OAuth 2.0 PKCE (Parking Dashboard)
+
+- **Skill Demonstrated:** Security-minded design, back-end development, incremental refactoring
+- **Situation:** In Parking Dashboard, sensitive information such as the Kinde tokens and API keys had to be kept from being exposed in the browser, so the decision was made to build a Backend for Frontend (BFF).
+- **Task:** I built the BFF, using AI-assisted development.
+- **Action:** I started with a single server.js that handled the Superset tokens plus the basics: CORS, a health check and error handling. Then I refactored it into config, services and routes, leaving server.js as the assembly point. On top of that structure, I added what turned it into a BFF: Kinde authentication, sessions, the proxy and multi-tenancy.
+- **Result:** The goal was met: all secrets lived on the server, not in the browser.
+- **Applicable Question Types:** "Tell me about your back-end experience", "Tell me about a time you protected sensitive data", "Describe how you evolved or refactored a codebase"
+
+### Crypto Tracker backend (personal project)
+
+- **Skill Demonstrated:** Back-end development, technical decision-making and self-directed learning
+- **Situation:** I built Crypto Tracker, a personal project, to learn backend development and to have concrete evidence of those skills on my CV.
+- **Task:** I set out to build a server that could interact with cryptocurrency APIs to track different coins, with alerts and cron jobs running to keep me up to date.
+- **Action:** I started with the foundation (Express, TypeScript, configuration, MongoDB, error handling, health checks and CI) and then built the price-polling worker, the REST API and Firebase authentication with user profiles and an admin role. Next I added watchlists and email alerts, and replaced node-cron with Agenda because node-cron kept the next run time and an isRunning flag in a single process's memory, so they were lost when the worker restarted. Finally, I tuned the connection pool, refactored, wrote HTML guides and added the OpenAPI specification and CORS.
+- **Result:** I was able to apply the backend concepts I needed. Crypto Tracker works, with a 33-operation REST API documented with OpenAPI 3.0 and a suite of 600+ tests with CI, and it is ready for a front end, possibly as part of a web application.
+- **Applicable Question Types:** "Tell me about a personal project", "How did you learn a new skill?", "Tell me about a technical decision you made and why"
+
+### Spec-driven development with AI tools
+
+- **Skill Demonstrated:** Process design and automation, controlled use of AI tools, delivery speed
+- **Situation:** While developing, I realized that every screen or feature went through the same process, and that I could automate a large part of it with the OpenSpec workflow.
+- **Task:** I set out to break development down into sequential specs, each with a clear proposal, because this workflow is what speeds up feature development the most.
+- **Action:** I started by exploring the topic and, once my doubts were cleared, I prepared the proposal and reviewed it. The AI then implemented my requirement in code from the spec, and I reviewed that code and requested corrections when needed. Finally, I checked for any bugs or errors that might come up, archived the spec and made the corresponding commit.
+- **Result:** I significantly sped up the development of each feature with a controlled, structured workflow, and I applied it across 50+ specs in Crypto Tracker.
+- **Applicable Question Types:** "How do you use AI in your development work?", "Tell me about a time you improved your own workflow", "How do you keep quality when using AI-generated code?"
 
 > **Note:** `[STAR_QUESTION_TYPES]` lists question patterns this example answers — for example: "Tell me about a conflict you resolved", "Describe a time you led without authority", "Give me an example of delivering under a tight deadline."
 
@@ -46,66 +91,6 @@ R — Result: What was the outcome? Quantify where possible.
 <!-- Path A creates stubs from discovered achievements. User completes S/T/A/R manually. ARCH-0007: never fabricate these fields. -->
 
 > **REQ-0012 note:** Path A creates stubs only when it discovers an achievement not already covered by a ready-made example. The "What Happened" and "Why It Matters" fields are filled by extraction from your documents; the S/T/A/R fields are left for you to complete from memory. The system never drafts S/T/A/R from inference.
-
-### Angular monolith to modular lazy-loaded architecture (CaravanTechs)
-
-- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
-- **What Happened:** Identified and led a complete structural refactor of an Angular application with monolithic modules (initial load of ~100 MB), migrating it to a modular architecture with lazy loading, and set the folder structure, module conventions and code standards.
-- **Why It Matters:** Shows diagnosing a structural performance problem and leading an architecture change on a legacy codebase; fits ownership, technical leadership and performance questions.
-- **Situation:** *(complete this)*
-- **Task:** *(complete this)*
-- **Action:** *(complete this)*
-- **Result:** *(complete this)*
-
-### Single-codebase multitenant architecture for 6+ municipalities (Punto de Venta)
-
-- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
-- **What Happened:** Designed a subdomain-based multitenant architecture where one codebase serves 6+ municipalities, with dynamic themes, isolated Firebase projects, feature flags and per-environment configuration, resolved via Next.js middleware without per-client rebuilds.
-- **Why It Matters:** Demonstrates system design that scales without multiplying maintenance costs; fits architecture, trade-off and design-decision questions.
-- **Situation:** *(complete this)*
-- **Task:** *(complete this)*
-- **Action:** *(complete this)*
-- **Result:** *(complete this)*
-
-### Legacy React to Next.js 15 (App Router) migration (Punto de Venta)
-
-- **Source:** CV (Nicolas_Nitri_CV_ES.pdf)
-- **What Happened:** Completed the full migration of a legacy React application to Next.js 15 with App Router, adopting a functional-domain architecture, multi-layer route-protection middlewares and Firebase Authentication.
-- **Why It Matters:** Evidence of leading a large migration end to end; fits change-management, learning-new-technology and technical-decision questions.
-- **Situation:** *(complete this)*
-- **Task:** *(complete this)*
-- **Action:** *(complete this)*
-- **Result:** *(complete this)*
-
-### Express BFF with OAuth 2.0 PKCE (Parking Dashboard)
-
-- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
-- **What Happened:** Built a Backend for Frontend in Express that centralizes OAuth authentication, proxies to microservices, manages sessions and generates guest JWT tokens for embedded analytics.
-- **Why It Matters:** Shows reach beyond front-end and security-minded design; useful for "You don't have X" questions about backend experience and for the full-stack transition.
-- **Situation:** *(complete this)*
-- **Task:** *(complete this)*
-- **Action:** *(complete this)*
-- **Result:** *(complete this)*
-
-### Crypto Tracker backend (personal project)
-
-- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), Independent Projects section
-- **What Happened:** Built a REST API (33 operations, OpenAPI 3.0) with a separate scheduled-jobs worker using a distributed MongoDB lease, idempotent email alerts via the transactional outbox pattern, and a suite of 600+ tests with CI.
-- **Why It Matters:** Concrete evidence of backend growth toward full stack: data modeling, concurrency handling and testing discipline.
-- **Situation:** *(complete this)*
-- **Task:** *(complete this)*
-- **Action:** *(complete this)*
-- **Result:** *(complete this)*
-
-### Spec-driven development with AI tools
-
-- **Source:** CV (Nicolas_Nitri_CV_ES.pdf), LinkedIn profile
-- **What Happened:** Works with spec-driven development integrating Claude Code, agents, OpenSpec and custom skills: requirements are turned into spec proposals and each spec is developed on its own branch (implementation, archive, commit, merge); 50+ specs in Crypto Tracker.
-- **Why It Matters:** Shows a deliberate, controlled way of using AI to speed up delivery without losing architectural control; fits process and "how do you use AI" questions.
-- **Situation:** *(complete this)*
-- **Task:** *(complete this)*
-- **Action:** *(complete this)*
-- **Result:** *(complete this)*
 
 ---
 

@@ -8,8 +8,12 @@ Front-end specialist working toward a senior full-stack role. Energized by featu
 
 ## Strongest Behaviors
 
-<!-- Pending: not yet collected. Complete with `/setup --section behavioral`. -->
-- **[BEHAVIOR]:** [BEHAVIOR_DESCRIPTION]
+- **Delivers the ticket first, then improves the code:** When a task changes part of the code, even a minor fix to a component's behavior, solves the problem in the ticket first. Then, depending on available time and workload, reviews the whole component to make it reusable if it is not, and to simplify it so it is easier to understand and maintain.
+- **Plans before building:** Before developing a new screen, takes the time needed to plan and analyze it, aiming for a responsive, reusable and as simple as possible solution through abstraction and componentization.
+- **Looks for refactors between tasks:** With free time between tasks, usually reviews the project code and analyzes possible refactors, especially in large screens or components that are not properly componentized or abstracted, so the code is better organized, quicker to understand and easier to maintain over time.
+- **Defines clear specs before writing code:** Delegates repetitive implementation to AI tools while retaining control of architecture and code quality.
+- **Builds architectures that scale:** Prefers them to scale without multiplying maintenance costs.
+- **Collaborates across areas:** Works closely with design, backend and product management.
 
 ## Work Preferences
 
@@ -56,9 +60,8 @@ Front-end specialist working toward a senior full-stack role. Energized by featu
 
 ## Application Usage
 
-<!-- Pending: depends on Strongest Behaviors. Complete with `/setup --section behavioral`. -->
-- **CV:** [USAGE_CV]
-- **Cover Letter:** [USAGE_COVER_LETTER]
+- **CV:** Show these behaviors through experience bullets backed by `01-candidate-profile.md` (refactors, reusable architecture, responsive interfaces), not as adjectives in the summary.
+- **Cover Letter:** Use one behavior, the closest to the posting's need, tied to a real project. For maintenance or legacy roles, lead with "ticket first, then improve". For new feature roles, lead with "plans before building".
 
 ## Inferred Items
 
@@ -66,8 +69,5 @@ Front-end specialist working toward a senior full-stack role. Energized by featu
 
 *[Inferred from LinkedIn about section — review before relying on this]*
 
-- Prefers building architectures that scale without multiplying maintenance costs.
-- Works closely with design, backend and product management.
-- Defines clear specs before writing code, delegating repetitive implementation to AI tools while retaining control of architecture and code quality.
 
 > **REQ-0010 note:** Items inferred from sources such as the LinkedIn about section, reference letters, or other secondary documents are labeled with the verbatim convention above and kept in this section, separate from user-confirmed scored assessments. The label text `*[Inferred from <source> — review before relying on this]*` is the exact phrasing — `/expand` must use this exact text when appending inferred behavioral items.

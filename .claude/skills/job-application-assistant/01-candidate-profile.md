@@ -28,6 +28,8 @@
 ### Front-End Developer — DINOIA
 **Period:** October 2020 – June 2026 | **Location:** Santa Fe, Argentina
 
+- Implemented each screen from the Figma design provided, across all the projects below.
+
 **CaravanTechs — Livestock and agricultural management platform with real-time monitoring**
 *Angular · TypeScript · Mapbox GL · Socket.IO · RxJS*
 - Developed all new product features within a multidisciplinary team (design, backend, PM).
@@ -72,10 +74,10 @@
 
 ## Technical Skills
 
-- **Primary:** TypeScript, JavaScript, React 18/19, Next.js 15 (App Router), Angular
+- **Primary:** TypeScript, JavaScript, React 18/19, Next.js 15 (App Router), Angular, HTML/CSS (advanced)
 - **Secondary:** Redux Toolkit, Zustand, SWR, RxJS, Orval + OpenAPI, Tailwind CSS, shadcn/ui, MUI v5, React Hook Form, Zod, Node.js / Express (BFF), MongoDB / Mongoose, Firebase Authentication, OAuth 2.0 PKCE, Socket.IO
-- **Domain:** Multitenant architecture, lazy loading / code splitting, internationalization (next-intl), geospatial and maps (Mapbox GL, Deck.GL), legacy migration and refactoring, spec-driven development with AI tools
-- **Tools:** Docker (Compose), GitHub Actions (CI/CD), Vercel, Render, Jira, Bitbucket, Figma, Confluence, Claude Code, OpenSpec
+- **Domain:** Multitenant architecture, responsive design, lazy loading / code splitting, internationalization (next-intl), geospatial and maps (Mapbox GL, Deck.GL), legacy migration and refactoring, spec-driven development with AI tools
+- **Tools:** Git, Docker (Compose), GitHub Actions (CI/CD), Vercel, Render, Jira, Bitbucket, Figma, Confluence, Claude Code, OpenSpec
 
 ---
 
